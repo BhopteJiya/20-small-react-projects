@@ -1,2 +1,3 @@
-# 20-small-react-projects
-I have built 20 small React projects to strengthen my skills in components, hooks, state management, and API integration
+# 20 Small React Projects
+A collection of mini React projects for practice and learning.
+
